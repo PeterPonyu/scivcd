@@ -42,9 +42,6 @@ Issues = "https://github.com/PeterPonyu/scivcd/issues"
 where = ["."]
 include = ["scivcd*"]
 
-[tool.setuptools.package-data]
-scivcd = ["fonts/*.ttf"]
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
